@@ -10,11 +10,11 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {
+    "@fontsource/silkscreen": "^5.2.5",
     "@malilion/block-ui-icons": "workspace:^",
     "@malilion/block-ui-react": "workspace:^",
     "@malilion/block-ui-themes": "workspace:^",
     "@malilion/block-ui-tokens": "workspace:^",
-    "@fontsource/silkscreen": "^5.2.5",
     "react": "^19.3.0",
     "react-dom": "^19.3.0"
   },
@@ -22,6 +22,6 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.1.1",
-    "vite": "^8.3.3"
+    "vite": "^8.4.3"
   }
 }
